@@ -1,0 +1,39 @@
+<html>
+
+<body>
+    <h2>javascript array sort</h2>
+    <p>click the button to sort the array in ascending order</p>
+    <button onclick="ascending()">ascending order</button>
+    <button onclick="descending()">descending order</button>
+    <p id="result"></p>
+    <script>
+        var points = [27, 190, 51, 8, 93, 870];
+        document.getElementById("result").innerHTML = points;
+        function ascending() {
+            points.sort(function (a, b) { return a - b });
+            document.getElementById("result").innerHTML = points;
+        }
+        function descending() {
+            points.sort(function (a, b) { return b - a });
+            document.getElementById("result").innerHTML = points;
+        }
+    </script>
+</body>
+
+</html>
+
+<html>
+<body>
+    <p>multilpy every elementof the array by 65</p>
+    <p id="product_value"></p>\
+    <script>
+        var numbers = [27, 190, 51, 8, 93, 870];
+        function myfunction(num) {
+            return num * 675;
+        }
+        var newarray = numbers.map(myfunction);
+        document.getElementById("product_value").innerHTML = newarray;
+    </script>
+</body>
+
+</html>
